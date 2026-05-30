@@ -1,0 +1,38 @@
+# Xcode
+build/
+DerivedData/
+*.pbxuser
+*.xcworkspace/
+xcuserdata/
+*.xcworkspace
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# App specific
+*.app
+*.ipa
+
+# Misc
+.env
+.env.local
